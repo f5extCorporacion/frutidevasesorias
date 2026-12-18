@@ -39,7 +39,7 @@
   {
     "name": "FrutiBot",
     "detail": "Customer-service-focused agent. Agent trained to optimize your sales and attention.",
-    "img": "/services/marca.png",
+    "img": "/services/marca.jpg",
     "features": [
       "Fast",
       "Optimized",
@@ -52,7 +52,7 @@
  {
         "name": "AshportPark",
         "detail": "Software designed for managing your parking facility. Special features that simplify the operation of your business."
-      ,"img":"/services/marca.png",
+      ,"img":"/services/marca.jpg",
        "features": [
         "Fast",
         "Optimized",
@@ -65,7 +65,7 @@
         {
         "name": "AshportRestaurant",
         "detail": "Software designed for managing your restaurant. Special features that simplify the operation of your business."
-      ,"img":"/services/marca.png",
+      ,"img":"/services/marca.jpg",
        "features": [
         "Fast",
         "Optimized",

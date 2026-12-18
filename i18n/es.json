@@ -40,40 +40,38 @@
       {
         "name": "FrutiBot",
         "detail": "Agente centrado en atención al cliente. Agente entrenado para optimizar tus ventas y atención."
-         ,"img":"/services/marca.png",
+         ,"img":"/services/marca.jpg",
            "features": [
         "Rápido",
         "Optimizado",
         "Potente",
         "Licencia corporativa",
-        "Funciones Ashport",
-        "Agentes 24/7"
+        "Funciones Ashport"
+        
       ]
       },
       {
         "name": "AshportPark",
         "detail": "programa entrenado para la administración de tu parqueadero. Funcionalidades especiales que hacen más fácil el funcionamiento de tu negocio."
-      ,"img":"/services/marca.png",
+      ,"img":"/services/marca.jpg",
        "features": [
         "Rápido",
         "Optimizado",
         "Potente",
         "Licencia corporativa",
-        "Funciones Ashport",
-        "Funcionamiento 24/7"
+        "Funciones Ashport"
       ]
       },
         {
         "name": "AshportRestaurant",
         "detail": "programa entrenado para manejo de tu restaurante. Funcionalidades especiales que hacen más fácil el funcionamiento de tu negocio."
-      ,"img":"/services/marca.png",
+      ,"img":"/services/marca.jpg",
        "features": [
         "Rápido",
         "Optimizado",
         "Potente",
         "Licencia corporativa",
-        "Funciones Ashport",
-        "Funcionamiento 24/7"
+        "Funciones Ashport"
       ]
       }
     ]
@@ -99,7 +97,7 @@
       "label": "Pedir cita por WhatsApp"
     },
     "logo": {
-      "src": "/services/marca.png",
+      "src": "/services/marca.jpg",
       "alt": "Frutidev"
     },
     "schedule": "Lun - Vie · 8:00 AM - 6:00 PM",
