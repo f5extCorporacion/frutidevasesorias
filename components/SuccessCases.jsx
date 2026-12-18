@@ -8,6 +8,7 @@ export default function SuccessCases() {
   const [selected, setSelected] = useState(null);
   const dialogRef = useRef(null);
 
+  // Abrir/cerrar el dialog nativo según el estado
   useEffect(() => {
     const dialog = dialogRef.current;
     if (!dialog) return;
@@ -18,7 +19,7 @@ export default function SuccessCases() {
     }
   }, [selected]);
 
-  // Cerrar con tecla Escape (por si acaso)
+  // Cerrar con Escape
   useEffect(() => {
     const dialog = dialogRef.current;
     if (!dialog) return;
@@ -44,7 +45,7 @@ export default function SuccessCases() {
           {t.cases.title}
         </h2>
 
-        {/* Grid: 1 col en móvil, 2 en sm, 3 en md+ */}
+        {/* Grid: 1 col móvil, 2 sm, 3 md+ */}
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6">
           {t.cases.items.map((item, i) => (
             <div
@@ -52,12 +53,13 @@ export default function SuccessCases() {
               onClick={() => setSelected(item)}
               className="card bg-base-100 shadow-lg cursor-pointer border border-base-300 hover:border-primary/40 transition-all duration-300 hover:-translate-y-1 overflow-hidden"
             >
-              {/* Imagen: altura adaptativa, no fija */}
+              {/* Imagen: aspecto fijo, sin recortes raros */}
               <figure className="aspect-[16/10] w-full bg-base-300 overflow-hidden">
                 <img
                   src={item.image}
                   alt={item.company}
                   loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover"
                 />
               </figure>
@@ -73,12 +75,9 @@ export default function SuccessCases() {
           ))}
         </div>
 
-        {/* Modal mejorado para móvil */}
-        <dialog
-          ref={dialogRef}
-          className="modal modal-bottom sm:modal-middle"
-        >
-          <div className="modal-box w-full max-w-2xl max-h-[90dvh] overflow-y-auto p-4 sm:p-6 rounded-t-2xl sm:rounded-2xl">
+        {/* Modal SIEMPRE centrado */}
+        <dialog ref={dialogRef} className="modal modal-middle">
+          <div className="modal-box w-[92vw] max-w-2xl max-h-[90dvh] overflow-y-auto p-4 sm:p-6 rounded-2xl">
             <button
               onClick={() => setSelected(null)}
               aria-label="Cerrar"
@@ -89,7 +88,7 @@ export default function SuccessCases() {
 
             {selected && (
               <>
-                {/* Imagen responsiva: no se recorta en móvil */}
+                {/* Imagen responsiva dentro del modal */}
                 <div className="w-full aspect-[16/10] sm:aspect-video bg-base-300 rounded-lg overflow-hidden mb-4">
                   <img
                     src={selected.image}
