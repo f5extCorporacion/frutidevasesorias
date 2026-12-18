@@ -1,0 +1,121 @@
+{
+  "nav": {
+    "cases": "Casos de Éxito",
+    "services": "Servicios",
+    "about": "Nosotros",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "title": "Sistemas que transforman tu negocio",
+    "subtitle": "Agentes inteligentes y desarrollo robusto para optimizar ventas y gestión empresarial.",
+    "cta": "Asesoría Gratuita"
+  },
+  "cases": {
+    "title": "Casos de Éxito",
+    "items": [
+      {
+        "company": "Restaurante",
+        "summary": "Recuperación de ventas con FrutiBot",
+        "testimonial": "Mi empresa estaba baja en ventas y con el servicio con FrutiBot logramos aumentar nuestras ventas y captar más clientes.",
+        "image": "/case-a.jpg"
+      },
+      {
+        "company": "Emprendiminetos",
+        "summary": "Optimización de puntos de venta con FrutiDev",
+        "testimonial": "Con los servicios de FrutiDev logramos optimizar nuestros puntos de venta y organizar nuestra empresa digitalmente. Ahora vendemos sin problemas.",
+        "image": "/case-b.jpg"
+      },
+      {
+        "company": "Parkeo",
+        "summary": "Transformación digital integral",
+        "testimonial": "La implementación de agentes y sistemas de FrutiDev nos permitió reducir costos operativos y escalar sin fricción.",
+        "image": "/case-c.jpg"
+      }
+    ]
+  },
+  "services": {
+    "title": "Servicios",
+    "items": [
+
+      {
+        "name": "FrutiBot",
+        "detail": "Agente centrado en atención al cliente. Agente entrenado para optimizar tus ventas y atención."
+         ,"img":"/services/marca.png",
+           "features": [
+        "Rápido",
+        "Optimizado",
+        "Potente",
+        "Licencia corporativa",
+        "Funciones Ashport",
+        "Agentes 24/7"
+      ]
+      },
+      {
+        "name": "AshportPark",
+        "detail": "programa entrenado para la administración de tu parqueadero. Funcionalidades especiales que hacen más fácil el funcionamiento de tu negocio."
+      ,"img":"/services/marca.png",
+       "features": [
+        "Rápido",
+        "Optimizado",
+        "Potente",
+        "Licencia corporativa",
+        "Funciones Ashport",
+        "Funcionamiento 24/7"
+      ]
+      },
+        {
+        "name": "AshportRestaurant",
+        "detail": "programa entrenado para manejo de tu restaurante. Funcionalidades especiales que hacen más fácil el funcionamiento de tu negocio."
+      ,"img":"/services/marca.png",
+       "features": [
+        "Rápido",
+        "Optimizado",
+        "Potente",
+        "Licencia corporativa",
+        "Funciones Ashport",
+        "Funcionamiento 24/7"
+      ]
+      }
+    ]
+  },
+  "about": {
+    "title": "Nosotros",
+    "content": "En FrutiDev somos especialistas en la creación de sistemas potentes y robustos que generan un antes y un después en nuestros clientes. Tenemos agentes y sistemas desarrollados para optimizar tus ventas y tu empresa. Asesórate y no pierdas más dinero."
+  },
+ "contact": {
+    "title": "Contacto",
+    "subtitle": "Estamos listos para ayudarte",
+    "cta": "Asesoría Gratuita",
+    "note": "Escríbenos y agenda una cita.",
+    "location": {
+      "city": "Cali",
+      "country": "Colombia",
+      "address": "Cali, Valle del Cauca, Colombia",
+      "mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127485.64!2d-76.5320!3d3.4516"
+    },
+    "whatsapp": {
+      "number": "573001234567",
+      "message": "Hola 👋, quiero agendar una cita de asesoría gratuita.",
+      "label": "Pedir cita por WhatsApp"
+    },
+    "logo": {
+      "src": "/services/marca.png",
+      "alt": "Frutidev"
+    },
+    "schedule": "Lun - Vie · 8:00 AM - 6:00 PM",
+    "email": "contacto@frutidev.com"
+  },
+  "footer": {
+    "brand": "Frutidev",
+    "copyright": "© 2025 Frutidev. Todos los derechos reservados.",
+    "createdBy": "Creado por Frutidev",
+    "social": [
+      { "name": "Instagram", "url": "#" },
+      { "name": "LinkedIn", "url": "#" },
+      { "name": "GitHub", "url": "#" }
+    ]
+  },
+  "chat": {
+    "greeting": "¡Hola! Bienvenido a FrutiDev. Pronto podrás chatear con nosotros."
+  }
+}

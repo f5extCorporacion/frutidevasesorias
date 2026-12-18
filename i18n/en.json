@@ -1,0 +1,120 @@
+{
+  "nav": {
+    "cases": "Success Cases",
+    "services": "Services",
+    "about": "About Us",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Systems that transform your business",
+    "subtitle": "Intelligent agents and robust development to optimize sales and business management.",
+    "cta": "Free Consultation"
+  },
+  "cases": {
+    "title": "Success Cases",
+    "items": [
+      {
+        "company": "Restaurante",
+        "summary": "Sales recovery with FrutiBot",
+        "testimonial": "My company was low on sales and with the FrutiBot service we managed to increase our sales and attract more clients.",
+        "image": "/case-a.jpg"
+      },
+      {
+        "company": "Emprendiminetos",
+        "summary": "Point-of-sale optimization with FrutiDev",
+        "testimonial": "With FrutiDev services we optimized our points of sale and organized our company digitally. Now we sell without problems.",
+        "image": "/case-b.jpg"
+      },
+      {
+        "company": "Parkeo",
+        "summary": "End-to-end digital transformation",
+        "testimonial": "Implementing FrutiDev agents and systems allowed us to reduce operating costs and scale without friction.",
+        "image": "/case-c.jpg"
+      }
+    ]
+  },
+  "services": {
+    "title": "Services",
+   "items": [
+  {
+    "name": "FrutiBot",
+    "detail": "Customer-service-focused agent. Agent trained to optimize your sales and attention.",
+    "img": "/services/marca.png",
+    "features": [
+      "Fast",
+      "Optimized",
+      "Powerful",
+      "Corporate license",
+      "Ashport features",
+      "Trained agents"
+    ]
+  },
+ {
+        "name": "AshportPark",
+        "detail": "Software designed for managing your parking facility. Special features that simplify the operation of your business."
+      ,"img":"/services/marca.png",
+       "features": [
+        "Fast",
+        "Optimized",
+        "Powerful",
+        "Corporate license",
+        "Ashport features",
+        "24/7 operation"
+      ]
+      },
+        {
+        "name": "AshportRestaurant",
+        "detail": "Software designed for managing your restaurant. Special features that simplify the operation of your business."
+      ,"img":"/services/marca.png",
+       "features": [
+        "Fast",
+        "Optimized",
+        "Powerful",
+        "Corporate license",
+        "Ashport features",
+        "24/7 operation"
+      ]
+      }
+]
+  },
+  "about": {
+    "title": "About Us",
+    "content": "At FrutiDev we specialize in building powerful, robust systems that make a before-and-after difference for our clients. We have agents and systems developed to optimize your sales and your company. Get advice and stop losing money."
+  },
+ "contact": {
+"title": "Contact",
+"subtitle": "We’re ready to help you",
+"cta": "Free Consultation",
+"note": "Write to us and schedule an appointment.",
+"location": {
+"city": "Cali",
+"country": "Colombia",
+"address": "Cali, Valle del Cauca, Colombia",
+"mapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127485.64!2d-76.5320!3d3.4516"
+},
+"whatsapp": {
+"number": "573001234567",
+"message": "Hi 👋, I want to schedule a free consultation.",
+"label": "Schedule via WhatsApp"
+},
+"logo": {
+"src": "/assets/logo-frutidev.png",
+"alt": "Frutidev"
+},
+"schedule": "Mon - Fri · 8:00 AM - 6:00 PM",
+"email": "contacto@frutidev.com"
+},
+"footer": {
+"brand": "Frutidev",
+"copyright": "© 2025 Frutidev. All rights reserved.",
+"createdBy": "Created by Frutidev",
+"social": [
+{ "name": "Instagram", "url": "#" },
+{ "name": "LinkedIn", "url": "#" },
+{ "name": "GitHub", "url": "#" }
+]
+},
+  "chat": {
+    "greeting": "Hello! Welcome to FrutiDev. Chat coming soon."
+  }
+}
